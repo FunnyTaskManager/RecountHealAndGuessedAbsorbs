@@ -1,6 +1,6 @@
-## Interface: 30300
+## Interface: 50400
 ## Title: RecountHealAndGuessedAbsorbs
-## Author: Extrem
+## Author: Sirus
 ## Notes: |@Version: 3@|A module for recount that merge heal and absorb in a tab
 ## Notes-ruRU: |@Version: 3@|Модуль для Recount, объединяющий исцеление и поглощение на одной вкладке
 ## RequiredDeps: Recount
